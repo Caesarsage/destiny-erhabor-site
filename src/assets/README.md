@@ -11,7 +11,11 @@ instead — the resume PDF, for one.
 the design's `[PHOTO]` frame rather than failing the build.
 
 To replace it, drop a new file in under the same stem and delete the old one.
-Nothing else to change.
+Then refresh the public headshot copy, which the /headshot/ page and outside
+forms link to directly:
+
+    sips -s format jpeg -s formatOptions 88 src/assets/portrait.png \
+      --out public/destiny-erhabor-headshot.jpg
 
 The frame is 4:5 and cover-crops whatever it is given, from the centre. The
 current source is square, so the sides are trimmed and the full height is kept.

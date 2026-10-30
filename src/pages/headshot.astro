@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { headshotUrl, portraitAlt, site } from '../data/site';
+
+/* Forms that ask for "a publicly accessible URL to a headshot" want the image
+   itself, not a page about it — so the link to hand out is the file in
+   `public/`, and this page is only somewhere to see it and copy that link. */
+const directUrl = new URL(headshotUrl, Astro.site).href;
+
+const description = `Headshot of ${site.name}, free to use alongside talks, articles and event listings.`;
+---
+
+<Base title="Headshot" description={description}>
+  <section class="wrap rail page-intro">
+    <div class="mono rail-label">Press</div>
+    <div>
+      <h1 class="page-h1">Headshot</h1>
+      <p class="dek">
+        Free to use with talks, articles, event pages and bios. No credit needed. Link straight to
+        the image below, or download a copy.
+      </p>
+
+      <figure class="headshot">
+        <img src={headshotUrl} alt={portraitAlt} width="1254" height="1254" />
+      </figure>
+
+      <div class="direct">
+        <div class="mono">Direct link</div>
+        <a class="direct-url mono" href={headshotUrl}>{directUrl}</a>
+        <div class="mono direct-meta">JPEG · 1254 × 1254</div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href={headshotUrl} download>
+          Download
+          <Icon name="download" size={15} />
+        </a>
+        <a class="btn btn-ghost" href="/about/">
+          Bio
+          <Icon name="arrow" size={15} />
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .headshot {
+    margin: 40px 0 0;
+    max-width: 420px;
+  }
+
+  .headshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .direct {
+    display: grid;
+    gap: 8px;
+    margin-top: 28px;
+  }
+
+  /* The URL is the thing people come for, so it may break anywhere rather
+     than push the page sideways on a phone. */
+  .direct-url {
+    font-size: 14px;
+    letter-spacing: 0;
+    text-transform: none;
+    overflow-wrap: anywhere;
+  }
+
+  .direct-meta {
+    color: var(--muted);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 34px;
+  }
+
+  @media (max-width: 900px) {
+    .headshot {
+      max-width: none;
+    }
+    .actions .btn {
+      justify-content: center;
+      width: 100%;
+    }
+  }
+</style>

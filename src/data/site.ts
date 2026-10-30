@@ -25,6 +25,13 @@ export const resumeUrl = '/destiny-erhabor-cv.pdf';
  */
 export const portraitAlt = 'Destiny Erhabor';
 
+/**
+ * The same photo at a fixed URL, byte for byte, for forms that ask for a
+ * publicly accessible headshot link. It is a JPEG copy of the portrait, so
+ * replacing one means re-exporting the other.
+ */
+export const headshotUrl = '/destiny-erhabor-headshot.jpg';
+
 export const nav = [
   { label: 'Experience', href: '/experience/' },
   { label: 'Open source', href: '/open-source/' },

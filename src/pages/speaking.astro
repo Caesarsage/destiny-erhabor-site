@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { mailto } from '../data/site';
+import { headshotUrl, mailto, portraitAlt } from '../data/site';
 
 const description =
   'Podcasts, keynotes and training for engineers moving into cloud native work — the same instinct as the writing, out loud.';
@@ -137,6 +137,26 @@ const topics = [
     </div>
   </section>
 
+  <section class="wrap rail section">
+    <h2 class="mono">Press kit</h2>
+    <div class="rows">
+      <article class="list-row press-row">
+        <img class="press-thumb" src={headshotUrl} alt={portraitAlt} width="88" height="88" />
+        <div class="list-body">
+          <h3><a href="/headshot/">Headshot</a></h3>
+          <p>
+            For event pages and programmes. Free to use, no credit needed — link to the image
+            directly or download a copy.
+          </p>
+        </div>
+        <a class="btn btn-ghost press-cta" href="/headshot/">
+          Get the photo
+          <Icon name="arrow" size={14} />
+        </a>
+      </article>
+    </div>
+  </section>
+
   <section class="wrap section topics-section">
     <div class="topics panel-split">
       <div>
@@ -258,6 +278,28 @@ const topics = [
     color: var(--muted);
   }
 
+  .press-row {
+    grid-template-columns: 88px minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .press-thumb {
+    display: block;
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .list-body h3 a {
+    color: var(--ink);
+  }
+
+  .press-cta {
+    padding: 12px 18px;
+    font-size: 12px;
+  }
+
   .topics {
     padding: 32px 40px;
     border: 1px solid var(--rule);
@@ -297,6 +339,14 @@ const topics = [
 
     .when {
       padding-top: 0;
+    }
+
+    .press-row {
+      gap: 16px;
+    }
+
+    .press-cta {
+      justify-content: center;
     }
 
     .topics {
