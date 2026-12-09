@@ -14,17 +14,17 @@
   current: true
   heading: Documentation Lead, v1.38
   summary: >-
-    Leading the documentation workstream for the release and directing five
+    Leading the documentation workstream for the release and directing four
     shadows across feature-blog coordination, reference regeneration and the
     release-day docs freeze. Docs shadow on v1.37 first, stepping up to lead
-    after shipping two complete reference sets end to end.
+    after shipping complete reference sets end to end.
 
 - id: reference-docs
   order: 2
   section: kubernetes
   title: Reference tooling
   repo: kubernetes-sigs/reference-docs
-  heading: Generation, from hours to minutes
+  heading: One generator, detected from the spec
   bullets:
     - >-
       Removed the hand-maintained per-release configuration that gated every
@@ -36,7 +36,8 @@
       omitted them.
     - >-
       Removed 420 duplicate and wrongly grouped pages by fixing cross-group
-      version collisions in resource bucketing.
+      version collisions, cutting the output from 577 pages to 157 and a local
+      site build to about two minutes.
     - >-
       Opened the reference to native Hugo rendering with generator backends that
       coexist with the production output under byte-identical guarantees, so no
@@ -50,7 +51,7 @@
   heading: Shipping the docs everyone reads
   bullets:
     - >-
-      Shipped the complete reference documentation for two releases — API,
+      Shipped the complete reference documentation for three releases — API,
       kubectl, kubeadm, component and configuration — on the release-day
       deadline.
     - >-
@@ -61,7 +62,7 @@
       section, so readers find scheduling and device documentation in one place.
     - >-
       Reviews contributions across the project for technical accuracy and
-      style-guide conformance, among SIG Docs' most active reviewers.
+      style-guide conformance.
 
 - id: microcks-vscode
   order: 1

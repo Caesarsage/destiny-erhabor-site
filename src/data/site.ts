@@ -86,7 +86,7 @@ export const knowsAbout = [
 export const selectedWork = [
   {
     org: 'Kubernetes',
-    title: 'Reference generation, from hours to minutes',
+    title: 'Reference generation, straight from the spec',
     blurb:
       'Removed the hand-maintained configuration that gated every Kubernetes reference build — API groups, versions and kinds now come straight from the OpenAPI spec.',
   },
@@ -110,7 +110,7 @@ export const skills = [
   { label: 'Frontend', value: 'React, Next.js, Astro, TypeScript, Hugo' },
   { label: 'Mobile', value: 'React Native, Expo, over-the-air release management' },
   { label: 'Cloud', value: 'Kubernetes, Docker, Helm, ArgoCD, Terraform, AWS, Azure' },
-  { label: 'Platform', value: 'GitHub Actions, OIDC, Prow, Prometheus, Grafana, Loki, OpenTelemetry, Trivy' },
+  { label: 'Platform', value: 'GitHub Actions, OIDC, Prow, Prometheus, Grafana, Loki, OpenTelemetry, Checkov' },
   {
     label: 'Practice',
     value: 'Architecture decision records, phased migration, mutation testing, incident response, OpenAPI',

@@ -4,18 +4,43 @@ import Icon from '../components/Icon.astro';
 import { headshotUrl, mailto, portraitAlt } from '../data/site';
 
 const description =
-  'Podcasts, keynotes and training for engineers moving into cloud native work — the same instinct as the writing, out loud.';
+  'Talks, podcasts and training for engineers moving into cloud native work — the same instinct as the writing, out loud.';
 
 const episodeUrl =
   'https://www.logicata.com/blog/logicast-aws-news-s3-files-kubernetes-autoscaling-and-the-ai-investment-strategy-shaping-awss-future/';
 
 const inviteUrl = `${mailto}?subject=${encodeURIComponent('Speaking invitation')}`;
 
-const also = [
+const also: { title: string; blurb: string; when: string; url?: string }[] = [
   {
-    title: 'University keynotes and community guides',
-    blurb: 'Talks and written guides on cloud infrastructure as an AWS Community Builder.',
-    when: 'Ongoing',
+    title: 'KubeCon + CloudNativeCon Europe 2027, Barcelona',
+    blurb:
+      'Making Kubernetes API Reference Generation Less Manual and Less Error-Prone — with the three co-chairs of Kubernetes SIG Docs.',
+    when: 'March 2027',
+    url: 'https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/schedule/?id=1352787',
+  },
+  {
+    title: 'FlaskCon Africa 2026, Lagos',
+    blurb: 'Break the Contract, Not Production: Contract Testing Flask APIs with Microcks.',
+    when: 'December 2026',
+    url: 'https://flaskcon.com.ng/#speakers',
+  },
+  {
+    title: 'Cloud Native Lagos',
+    blurb:
+      'From First PR to LFX Mentee: How to Get Into the LFX Mentorship (and What Happens After).',
+    when: 'November 2026',
+    url: 'https://ocgroups.dev/cncf/group/y288573/event/m87f9fu',
+  },
+  {
+    title: 'DevFest Benin 2025 — workshop',
+    blurb: 'Building AI-Powered Web Apps with Firebase and Vertex.',
+    when: 'December 2025',
+  },
+  {
+    title: 'AWS Symposium, University of Ilorin — workshop',
+    blurb: 'Build and Deploy Your Frontend App: Step-by-Step with AWS Amplify.',
+    when: 'January 2024',
   },
   {
     title: 'Website lead, Kubernetes activities at KubeCon NA 2026',
@@ -110,7 +135,7 @@ const topics = [
         also.map((item) => (
           <article class="list-row">
             <div class="list-body">
-              <h3>{item.title}</h3>
+              <h3>{item.url ? <a href={item.url}>{item.title}</a> : item.title}</h3>
               <p>{item.blurb}</p>
             </div>
             <div class="when">{item.when}</div>

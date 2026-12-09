@@ -14,9 +14,9 @@
   Typography and palette follow src/styles/tokens.css so that clicking
   Resume does not feel like leaving the site. Light only — it is print.
 
-  The titles here deliberately read "Senior". The site says "Software and
-  Platform Engineer" for Oris; that divergence is intentional and was asked
-  for. See HANDOFF.md.
+  Oris title is Senior Software Engineer, Oct 2022 – present, here and on the
+  site, matching the employer letter. NOVA Bank and ClubZella are removed.
+  See HANDOFF.md.
 -->
 
 <link rel="stylesheet" href="cv.css">
@@ -38,8 +38,8 @@
 
   <p class="lede">
     Engineer across cloud native tooling and backend platforms. <b>Docs Lead for the Kubernetes
-    v1.38 release</b>, directing five shadows, and author of the rebuild that cut
-    reference-documentation generation <b>from hours to minutes</b>. At Oris, leads architecture on
+    v1.38 release</b>, directing four shadows, and maintainer of the tool that generates the
+    official Kubernetes API reference. At Oris, leads architecture on
     payroll correctness under concurrency, multi-tenant data isolation and service extraction.
     CNCF Ambassador.
   </p>
@@ -55,10 +55,10 @@
         </div>
         <ul>
           <li>Lead the documentation workstream for the v1.38 release cycle (GA 16 Dec 2026),
-            directing <b>five shadows</b> across feature-blog coordination, reference regeneration
+            directing <b>four shadows</b> across feature-blog coordination, reference regeneration
             and the release-day docs freeze.</li>
           <li>Docs shadow on <span class="tag">v1.37</span>; stepped up to lead after shipping the
-            complete v1.36 and v1.37 reference sets end to end.</li>
+            complete reference sets end to end.</li>
         </ul>
       </article>
 
@@ -68,14 +68,14 @@
           <span class="dates">2026</span>
         </div>
         <ul>
-          <li><b>Cut reference generation for each release from hours to minutes</b>, removing the
-            hand-maintained per-release configuration that gated every build — API groups, versions
-            and kinds are now detected directly from the OpenAPI spec.</li>
+          <li><b>Removed the hand-maintained per-release configuration</b> that gated every
+            build — API groups, versions and kinds are now detected directly from the OpenAPI spec.</li>
           <li><b>Corrected the API reference published on kubernetes.io</b>, which had been silently
             dropping enum values because the upstream spec omitted them; added a target that
             regenerates enum-complete OpenAPI from source.</li>
           <li><b>Removed 420 duplicate and wrongly-grouped pages</b> by fixing cross-group version
-            collisions in resource bucketing.</li>
+            collisions, cutting the output from 577 pages to 157 and a local site build to about two
+            minutes.</li>
           <li><b>Opened the API reference to native Hugo rendering</b> — two generator backends that
             coexist with the production HTML output under byte-identical guarantees, so no existing
             consumer had to change.</li>
@@ -88,13 +88,13 @@
           <span class="dates">2025 – present</span>
         </div>
         <ul>
-          <li><b>Shipped the complete reference documentation for two releases</b> (v1.36, v1.37) —
+          <li><b>Shipped the complete reference documentation for three releases</b> (v1.35, v1.36, v1.37) —
             API, kubectl, kubeadm, component and configuration — on the release-day deadline.</li>
           <li><b>Brought dark mode to kubernetes.io</b>, leading the Docsy theme upgrade that had
             blocked it and carrying the site across three major theme versions.</li>
           <li><b>Website lead for Kubernetes activities at KubeCon NA 2026</b> (Salt Lake City,
             November). Reviews contributions across the project for technical accuracy and
-            style-guide conformance — among SIG Docs' most active reviewers.</li>
+            style-guide conformance.</li>
         </ul>
       </article>
 
@@ -133,13 +133,17 @@
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Senior Backend &amp; Platform Engineer <span class="org">— Oris</span></h3>
-          <span class="dates">Aug 2023 – present</span>
+          <h3>Senior Software Engineer <span class="org">— Oris</span></h3>
+          <span class="dates">Oct 2022 – present</span>
         </div>
         <ul>
           <li>Technical lead on a multi-tenant HR, payroll, hiring, learning and field-sales
-            platform — <b>five product lines, 10,000+ users</b>, TypeScript and Go — owning
-            architecture from decision record through migration to production cutover.</li>
+            platform — <b>five products, 44 client companies</b>, TypeScript and Go — owning
+            architecture from decision record through migration to production cutover. Backend
+            Developer until 2025.</li>
+          <li><b>Turned one product into five</b>: wrote the business case and restructured the
+            backend into a shared core with one module per product. <b>Built the payroll
+            system</b>, which has issued 170,000+ payslips worth over £3 million since January 2025.</li>
           <li><b>Stopped employees being paid the wrong amount.</b> Records that fail consistency
             checks are held out of a pay run rather than paid incorrectly, and sign-off moved from an
             email trail that left no record to a multi-reviewer, fully auditable one.</li>
@@ -162,46 +166,27 @@
       <article class="entry">
         <div class="entry-head">
           <h3>DevOps Engineer <span class="org">— Monieswitch (contract)</span></h3>
-          <span class="dates">Aug – Nov 2025</span>
+          <span class="dates">Jul – Nov 2025</span>
         </div>
         <ul>
-          <li><b>Moved a payment gateway handling 500K+ daily transactions to Azure without losing a
-            single transaction</b>, holding total downtime under 45 minutes.</li>
-          <li><b>Cut incident resolution from 4 hours to 20 minutes</b> by building the observability
-            stack the team had been operating without — Grafana, Loki, Prometheus, OpenTelemetry.</li>
-          <li><b>Caught vulnerable dependencies and infrastructure drift before release</b> with
-            Trivy scanning and Terratest validation in the pipeline.</li>
+          <li><b>Moved the payment platform to Azure without losing a single transaction</b>,
+            holding total downtime under 45 minutes.</li>
+          <li><b>Built the observability stack the team had been operating without</b> — Grafana,
+            Loki, Tempo, Mimir, OpenTelemetry — so engineers find the cause of incidents and critical
+            bugs much faster.</li>
+          <li><b>Caught security misconfigurations and infrastructure drift before release</b> with
+            Checkov scanning and Terratest validation in the pipeline.</li>
         </ul>
       </article>
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Fullstack Engineer <span class="org">— NOVA Bank</span></h3>
-          <span class="dates">Feb – Aug 2025</span>
+          <h3>Technical Writer <span class="org">— Monieswitch (contract)</span></h3>
+          <span class="dates">Oct 2024 – Feb 2025</span>
         </div>
         <ul>
-          <li><b>Gave 200+ branch managers daily visibility into their own branch</b> for the first
-            time, building the ETL pipelines that move 500K+ customer records a day out of the
-            Finacle core banking system into embedded analytics — and <b>cut dashboard load from 8
-            seconds to under one</b> so they were usable at the counter.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Senior Software Engineer <span class="org">— ClubZella</span></h3>
-          <span class="dates">2022 – 2023</span>
-        </div>
-        <ul>
-          <li><b>Led a team of 7 engineers</b> on a creator-commerce marketplace for African art,
-            comics and collectibles, and owned its backend — orders, payments, auth, wallets and
-            roles, both deployment pipelines and the domain model.</li>
-          <li><b>Owned the path that takes money and delivers goods</b> — three payment providers
-            with webhook reconciliation and overpayment handling, then fulfilment on top: rate
-            quotes, address search and automatic vendor assignment.</li>
-          <li><b>Cut the time from merged code to production by 60%</b>, establishing the automated
-            testing and CI workflow the team had lacked, and moving the service off Lambda onto
-            containers codified in Terraform and Ansible.</li>
+          <li><b>Built the developer documentation site from scratch</b> for the November 2024
+            launch — getting-started guides, product docs, API reference and SDK docs.</li>
         </ul>
       </article>
 
@@ -216,7 +201,7 @@
         <div class="skill"><dt>Backend</dt><dd>NestJS, TypeORM, MySQL, PostgreSQL, Redis, Bull, Kafka, Testcontainers</dd></div>
         <div class="skill"><dt>Frontend</dt><dd>React, Next.js, Astro, React Native, Expo</dd></div>
         <div class="skill"><dt>Cloud</dt><dd>Kubernetes, Docker, Helm, ArgoCD, Terraform, Ansible, AWS (SQS, S3, KMS, IAM, ECR), Azure, GitHub Actions, OIDC</dd></div>
-        <div class="skill"><dt>Practice</dt><dd>Prometheus, Grafana, Loki, OpenTelemetry, Trivy, architecture decision records, phased migration, mutation testing, Hugo/Docsy, OpenAPI</dd></div>
+        <div class="skill"><dt>Practice</dt><dd>Prometheus, Grafana, Loki, OpenTelemetry, Checkov, architecture decision records, phased migration, mutation testing, Hugo/Docsy, OpenAPI</dd></div>
       </dl>
     </div>
   </section>
@@ -224,12 +209,14 @@
   <section class="sec">
     <div class="sec-label">Writing &amp; speaking</div>
     <div class="sec-body">
-      <p class="compact"><b>freeCodeCamp</b> — 24 published tutorials, 100K+ readers. Recent:
+      <p class="compact"><b>freeCodeCamp</b> — 24 published tutorials, 230,000+ views. Recent:
       zero-trust workload identity with SPIFFE, SPIRE and Cilium; Kubernetes authentication with
       x509, OIDC and cloud identity. <b>LogRocket</b>, <b>Microsoft Tech Community</b> and
       <b>Aviator</b> — Node.js authentication, SOLID in TypeScript, Azure App Service, CI/CD
-      practice. <b>AWS Community Builder</b> — guest on LogiCast AWS News (S5E14) and university
-      keynotes.</p>
+      practice. <b>Talks</b> — KubeCon + CloudNativeCon Europe 2027 with the SIG Docs co-chairs
+      (API reference generation); FlaskCon Africa 2026 (contract testing with Microcks); Cloud Native
+      Lagos 2026; workshops at DevFest Benin 2025 and the University of Ilorin AWS Symposium 2024.
+      <b>AWS Community Builder</b> — guest on LogiCast AWS News (S5E14).</p>
     </div>
   </section>
 

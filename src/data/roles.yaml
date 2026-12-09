@@ -4,15 +4,17 @@
 - id: oris
   order: 1
   org: Oris
-  role: Software and Platform Engineer
-  dates: Aug 2023 — present
+  role: Senior Software Engineer
+  dates: Oct 2022 — present
+  note: Backend Developer until 2025
   current: true
   # The architecture-ownership claim is made once, in the page dek above this
   # list. Do not restate it here.
   summary: >-
     Technical lead on a multi-tenant HR, payroll, hiring, learning and
-    field-sales platform — five product lines, more than ten thousand users,
-    TypeScript and Go.
+    field-sales platform — five products serving 44 client companies, TypeScript
+    and Go. Wrote the business case that turned one product into five, and the
+    shared core with one module per product that made it possible.
   bullets:
     - >-
       Stopped employees being paid the wrong amount — records failing a
@@ -32,6 +34,9 @@
       freeze, moving every read path, projection and report before demoting job
       offers to provenance only.
     - >-
+      Built the payroll system, which has issued more than 170,000 payslips worth
+      over £3 million since January 2025.
+    - >-
       Shipped a field-sales product across three repositories — backend, React
       admin console, and an Expo React Native app that keeps working when a
       representative loses signal in the field.
@@ -44,49 +49,26 @@
   order: 2
   org: Monieswitch
   role: DevOps Engineer
-  dates: Aug — Nov 2025
+  dates: Jul — Nov 2025
   note: Contract
   bullets:
     - >-
-      Moved a payment gateway handling over half a million daily transactions to
-      Azure without losing a single transaction, holding total downtime under
-      forty-five minutes.
+      Moved the payment platform to Azure without losing a single transaction,
+      holding total downtime under forty-five minutes.
     - >-
-      Cut incident resolution from four hours to twenty minutes by building the
-      observability stack the team had been operating without.
+      Built the observability stack the team had been operating without, so
+      engineers find the cause of incidents and critical bugs much faster.
     - >-
-      Caught vulnerable dependencies and infrastructure drift before release by
-      adding scanning and infrastructure tests to the deployment pipeline.
+      Caught security misconfigurations and infrastructure drift before release
+      with Checkov scanning and Terratest validation in the pipeline.
 
-- id: nova-bank
+- id: monieswitch-docs
   order: 3
-  org: NOVA Bank
-  role: Fullstack Engineer
-  dates: Feb — Aug 2025
+  org: Monieswitch
+  role: Technical Writer
+  dates: Oct 2024 — Feb 2025
+  note: Contract
   bullets:
     - >-
-      Gave more than two hundred branch managers daily visibility into their own
-      branch for the first time, building the pipelines that move half a million
-      customer records a day out of the core banking system into embedded
-      analytics.
-    - >-
-      Made those dashboards usable — load time fell from eight seconds to under
-      one, through caching and query tuning.
-
-- id: clubzella
-  order: 4
-  org: ClubZella
-  role: Software Engineer
-  dates: 2022 — 2023
-  note: Full time, last month on contract
-  bullets:
-    - >-
-      Led a team of seven engineers on a marketplace and creator platform for
-      African art, comics and collectibles — storefront, timed auctions, and the
-      payouts that put money in creators' hands.
-    # TODO: this is the one metric on the site without both ends. "From two days
-    # to four hours" would land harder than the percentage — needs the baseline.
-    - >-
-      Cut the time from merged code to production by sixty per cent,
-      establishing the automated testing and CI workflow the team had lacked and
-      redesigning the backend around domain boundaries.
+      Built the developer documentation site from scratch for the November 2024
+      launch — getting-started guides, product docs, API reference and SDK docs.

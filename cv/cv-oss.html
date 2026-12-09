@@ -34,7 +34,7 @@
 
   <p class="lede">
     I build open-source tools that a technical community depends on, and I stay close to the people
-    using them. <b>Documentation Lead for the Kubernetes v1.38 release</b>, directing five shadows
+    using them. <b>Documentation Lead for the Kubernetes v1.38 release</b>, directing four shadows
     to a fixed deadline. <b>Rebuilt the generator behind the API reference every Kubernetes user
     reads</b>, and spent an LFX mentorship turning a contract-testing CLI into something developers
     run before they push. CNCF Ambassador.
@@ -73,15 +73,16 @@
           <span class="dates">2026</span>
         </div>
         <ul>
-          <li><b>Cut generation for each release from hours to minutes</b>, removing the
-            hand-maintained per-release configuration that gated every build — API groups, versions
-            and kinds are now derived directly from the OpenAPI spec.</li>
+          <li><b>Removed the hand-maintained per-release configuration</b> that gated every build —
+            API groups, versions and kinds are now derived directly from the OpenAPI spec, and two
+            generators are merged into one.</li>
           <li><b>Found and fixed a silent correctness bug</b> in the published API reference: it had
             been dropping enum values because the upstream spec omitted them. Caught by validating
             generated output against source, not by reading it.</li>
           <li><b>Added a second generator backend</b> for native Hugo rendering, coexisting with the
             production output under byte-identical guarantees, so no downstream consumer had to
-            change. <b>Removed 420 duplicate pages</b> by fixing cross-group version collisions.</li>
+            change. <b>Removed 420 duplicate pages</b> by fixing cross-group version collisions, cutting
+            the output from 577 pages to 157 and a local site build to about two minutes.</li>
         </ul>
       </article>
 
@@ -94,18 +95,20 @@
       <article class="entry">
         <ul>
           <li><b>Documentation Lead, Kubernetes v1.38</b> — lead the workstream for the release
-            cycle, directing five shadows across feature coordination, reference regeneration and
-            the release-day freeze. Shipped the complete reference sets for v1.36 and v1.37 on a
-            deadline that does not move.</li>
+            cycle, directing four shadows across feature coordination, reference regeneration and
+            the release-day freeze. Shipped the complete reference sets for v1.35, v1.36 and v1.37
+            on a deadline that does not move. 2026 Kubernetes Contributor Award, SIG Docs.</li>
           <li><b>Reviews contributions across the project</b> for technical accuracy and style
-            conformance — among SIG Docs' most active reviewers. Most of the work is helping other
-            people land their change.</li>
+            conformance. Most of the work is helping other people land their change.</li>
           <li><b>CNCF Ambassador</b> and <b>AWS Community Builder</b>. Website lead for Kubernetes
             activities at KubeCon NA 2026. Mentor and trainer at NexaScale.</li>
-          <li><b>24 published tutorials on freeCodeCamp, 100K+ readers</b> — zero-trust workload
+          <li><b>24 published tutorials on freeCodeCamp, 230,000+ views</b> — zero-trust workload
             identity with SPIFFE, SPIRE and Cilium; Kubernetes authentication and networking;
             container runtimes; a distributed chatroom in Go. Explaining hard systems to people who
             have to use them is the same instinct as building tools for them.</li>
+          <li><b>Speaking</b> — KubeCon + CloudNativeCon Europe 2027 with the SIG Docs co-chairs, on
+            API reference generation; FlaskCon Africa 2026 on contract testing with Microcks; Cloud
+            Native Lagos on the LFX Mentorship.</li>
         </ul>
       </article>
     </div>
@@ -117,12 +120,14 @@
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Senior Backend &amp; Platform Engineer <span class="org">— Oris</span></h3>
-          <span class="dates">Aug 2023 – present</span>
+          <h3>Senior Software Engineer <span class="org">— Oris</span></h3>
+          <span class="dates">Oct 2022 – present</span>
         </div>
         <ul>
-          <li>Technical lead on a multi-tenant platform — <b>five product lines, 10,000+ users</b>,
-            TypeScript and Go — owning architecture from decision record to production cutover.</li>
+          <li>Technical lead on a multi-tenant platform — <b>five products, 44 client companies</b>,
+            TypeScript and Go — owning architecture from decision record to production cutover.
+            Backend Developer until 2025. Wrote the business case that turned one product into
+            five.</li>
           <li><b>Ended generation failures under concurrent load</b> by rebuilding the write path on
             explicit transactions, replacing decorator-managed ones that silently lost context
             across asynchronous job dispatch — and <b>made notification delivery at-least-once</b>
@@ -132,11 +137,10 @@
         </ul>
       </article>
 
-      <p class="compact"><b>Earlier</b> — DevOps Engineer at Monieswitch (2025): moved a payment
-      gateway handling 500K+ daily transactions to Azure with zero transaction loss, and cut
-      incident resolution from 4 hours to 20 minutes. Fullstack Engineer at NOVA Bank (2025):
-      pipelines moving 500K+ records a day, dashboard load from 8 seconds to under one. Senior
-      Software Engineer at ClubZella (2022 – 2023): led a team of 7.</p>
+      <p class="compact"><b>Also</b> — DevOps Engineer at Monieswitch (contract, Jul – Nov 2025):
+      moved the payment platform to Azure without losing a single transaction, and built the
+      observability stack the team had been operating without. Technical Writer there (contract,
+      Oct 2024 – Feb 2025): built the developer documentation site for launch.</p>
 
     </div>
   </section>

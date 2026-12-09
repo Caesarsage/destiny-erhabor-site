@@ -31,11 +31,11 @@
   </header>
 
   <p class="lede">
-    Documentation Lead for the Kubernetes v1.38 release, directing five shadows. I write for
-    developers and I ship the engineering behind the writing — <b>the rebuild that cut
-    reference-documentation generation from hours to minutes</b>, and the fix for an API reference
-    that had been silently dropping enum values. <b>Twenty-four published tutorials on freeCodeCamp,
-    read by more than a hundred thousand people.</b> CNCF Ambassador and AWS Community Builder.
+    Documentation Lead for the Kubernetes v1.38 release, directing four shadows. I write for
+    developers and I ship the engineering behind the writing — <b>the rebuild of the tool that
+    generates the Kubernetes API reference</b>, and the fix for an API reference that had been
+    silently dropping enum values. <b>Twenty-four published tutorials on freeCodeCamp, with more
+    than 230,000 views.</b> CNCF Ambassador and AWS Community Builder.
   </p>
 
   <section class="sec">
@@ -49,15 +49,16 @@
         </div>
         <ul>
           <li>Lead the documentation workstream for the release cycle (GA 16 Dec 2026),
-            <b>directing five shadows</b> across feature-blog coordination, reference regeneration
+            <b>directing four shadows</b> across feature-blog coordination, reference regeneration
             and the release-day docs freeze. Docs shadow on v1.37 first, stepping up to lead after
-            shipping the v1.36 and v1.37 reference sets end to end.</li>
-          <li><b>Shipped the complete reference documentation for two releases</b> — API, kubectl,
+            shipping reference sets end to end.</li>
+          <li><b>Shipped the complete reference documentation for three releases</b> (v1.35, v1.36,
+            v1.37) — API, kubectl,
             kubeadm, component and configuration — on the release-day deadline, in a project where
             the deadline does not move.</li>
           <li>Reviews contributions across the project for <b>technical accuracy and style-guide
-            conformance</b>, among SIG Docs' most active reviewers — the editorial standards role
-            at the scale of a project with thousands of contributors.</li>
+            conformance</b> — the editorial standards role at the scale of a project with thousands
+            of contributors.</li>
         </ul>
       </article>
 
@@ -80,14 +81,14 @@
           <span class="dates">2026</span>
         </div>
         <ul>
-          <li><b>Cut reference generation for each release from hours to minutes</b>, removing the
-            hand-maintained per-release configuration that gated every build — API groups, versions
-            and kinds are now detected directly from the OpenAPI spec.</li>
+          <li><b>Removed the hand-maintained per-release configuration</b> that gated every build —
+            API groups, versions and kinds are now detected directly from the OpenAPI spec.</li>
           <li><b>Caught and corrected a silent accuracy bug in the published API reference</b>: it
             had been dropping enum values because the upstream spec omitted them. Found by
             validating generated output against source, not by reading it.</li>
           <li><b>Removed 420 duplicate and wrongly-grouped pages</b> by fixing cross-group version
-            collisions in resource bucketing.</li>
+            collisions, cutting the output from 577 pages to 157 and a local site build to about
+            two minutes.</li>
           <li><b>Opened the reference to native Hugo rendering</b> — two generator backends that
             coexist with production output under byte-identical guarantees, so no consumer had to
             change.</li>
@@ -102,16 +103,17 @@
     <div class="sec-body">
       <article class="entry">
         <ul>
-          <li><b>freeCodeCamp — 24 published tutorials, 100K+ readers.</b> Long-form, hands-on,
+          <li><b>freeCodeCamp — 24 published tutorials, 230,000+ views.</b> Long-form, hands-on,
             API- and infrastructure-heavy: zero-trust workload identity with SPIFFE, SPIRE and
             Cilium; Kubernetes authentication with x509, OIDC and cloud identity; Kubernetes
             networking; container runtimes; a production-grade distributed chatroom in Go.</li>
           <li><b>LogRocket, Aviator and the Microsoft Educator Developer Blog</b> — Node.js
             authentication, SOLID in TypeScript, CI/CD pipelines, integration testing, Azure App
             Service, Databricks.</li>
-          <li><b>Developer education out loud</b> — guest on LogiCast AWS News (S5E14) as an AWS
-            Community Builder, university keynotes, and mentoring on Azure and DevSecOps
-            programmes at NexaScale.</li>
+          <li><b>Developer education out loud</b> — KubeCon + CloudNativeCon Europe 2027 talk on
+            API reference generation with the three SIG Docs co-chairs; FlaskCon Africa 2026; Cloud
+            Native Lagos; workshops at DevFest Benin 2025 and the University of Ilorin AWS
+            Symposium; guest on LogiCast AWS News (S5E14).</li>
         </ul>
       </article>
     </div>
@@ -144,35 +146,40 @@
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Senior Backend &amp; Platform Engineer <span class="org">— Oris</span></h3>
-          <span class="dates">Aug 2023 – present</span>
+          <h3>Senior Software Engineer <span class="org">— Oris</span></h3>
+          <span class="dates">Oct 2022 – present</span>
         </div>
         <ul>
-          <li>Technical lead on a multi-tenant HR and payroll platform — <b>five product lines,
-            10,000+ users</b>, TypeScript and Go. The engineering depth behind the writing: I
+          <li>Technical lead on a multi-tenant HR and payroll platform — <b>five products, 44 client
+            companies</b>, TypeScript and Go; Backend Developer until 2025. The engineering depth behind the writing: I
             document deployment and API surfaces because I build them.</li>
           <li><b>Stopped employees being paid the wrong amount</b>, and ended payroll generation
             failures under concurrent load by rebuilding the write path on explicit
-            transactions.</li>
+            transactions. The payroll system has issued 170,000+ payslips worth over £3m.</li>
         </ul>
       </article>
 
       <article class="entry">
         <div class="entry-head">
           <h3>DevOps Engineer <span class="org">— Monieswitch (contract)</span></h3>
-          <span class="dates">Aug – Nov 2025</span>
+          <span class="dates">Jul – Nov 2025</span>
         </div>
         <ul>
-          <li><b>Moved a payment gateway handling 500K+ daily transactions to Azure without losing
-            a single transaction</b>, and cut incident resolution from 4 hours to 20 minutes by
-            building the observability stack the team had been operating without.</li>
+          <li><b>Moved the payment platform to Azure without losing a single transaction</b>, and
+            built the observability stack the team had been operating without.</li>
         </ul>
       </article>
 
-      <p class="compact"><b>Earlier</b> — Fullstack Engineer at NOVA Bank (2025): gave 200+ branch
-      managers daily visibility into their own branch, cutting dashboard load from 8 seconds to
-      under one. Senior Software Engineer at ClubZella (2022 – 2023): led a team of 7 on a
-      creator-commerce marketplace.</p>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Technical Writer <span class="org">— Monieswitch (contract)</span></h3>
+          <span class="dates">Oct 2024 – Feb 2025</span>
+        </div>
+        <ul>
+          <li><b>Built the developer documentation site from scratch</b> for the November 2024
+            launch — getting-started guides, product docs, API reference and SDK docs.</li>
+        </ul>
+      </article>
 
     </div>
   </section>
